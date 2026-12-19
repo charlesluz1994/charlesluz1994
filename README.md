@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @charlesluz1994
 - 👀 I’m interested in Technology, sports, and history.
-- 🌱 I’m currently learning to improve my skills in Kubernetes, Cloud, and Message Queue.
-- 📫 How to reach me https://www.linkedin.com/in/charles-luz/ or charlesluz.pt@gmail.com
+- 🌱 I’m self-taught, curious, and enjoy learning about new technologies.
+- 📫 How to reach me https://www.linkedin.com/in/charles-luz/ or charlesluz.es@gmail.com
 
 
 <!---
